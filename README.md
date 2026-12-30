@@ -6,7 +6,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-morsy-1767111a6)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedmorsi3634@gmail.com)
-![Remote](https://img.shields.io/badge/Open%20to-Remote%20roles-7c3aed?style=for-the-badge)
 
 <br/><br/>
 
@@ -81,7 +80,6 @@ Secret-safe logging, run-time credential resolution, Sentry triage and structure
 
 - 🔭 Building public side projects around queues, webhooks and WhatsApp tooling
 - 🌱 Going deeper on distributed systems and LLM tooling
-- 💼 Looking for a **remote** full-stack / back-end role with a product team
 
 <div align="center">
 <br/>
